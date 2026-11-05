@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tawsela-app.netlify.app/sitemap.xml
+Sitemap: https://easydrugg-del.github.io/tawsela-legal/sitemap.xml
